@@ -26,3 +26,23 @@ header {
 button {
   padding: 0.25rem 0.5rem;
 }
+
+.shows-nav {
+  border-bottom: 1px solid white;
+  padding: 0.5rem;
+}
+
+.shows-list {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  align-items: center;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+}
