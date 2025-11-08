@@ -46,3 +46,8 @@ button {
   align-items: center;
   padding: 0.5rem;
 }
+
+.shows-list:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
